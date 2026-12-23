@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DGT - Skill India Digital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="top-strip no-print">
+    <a onclick="openResultSearch()">Click here to view CTS AITT Mains Examination-2026 Result</a>
+  </div>
+
+  <nav class="navbar no-print">
+    <div class="nav-left" onclick="openHome()">
+      <span class="menu-icon">&#9776;</span>
+      <div class="brand-emblem">
+        <img src="emblem.png" alt="MSDE" onerror="this.style.display='none'" />
+        <div class="min-text">MINISTRY OF SKILL DEVELOPMENT<br />AND ENTREPRENEURSHIP</div>
+      </div>
+      <div class="skill-logo">
+        Sk<span class="o">i</span><span class="g">ll</span> India
+        <span class="skill-sub">कौशल भारत - कुशल भारत</span>
+      </div>
+      <div class="iti-logo"><span class="c1">i</span><span class="c2">T</span><span class="c3">i</span></div>
+    </div>
+    <div class="nav-right">
+      <button class="nav-btn" onclick="openResultSearch()">RESULT</button>
+      <button class="nav-btn" onclick="openHome()">Instructor self registration on NIMS</button>
+      <button class="nav-btn nav-btn-solid" onclick="openResultSearch()">LOGIN</button>
+    </div>
+  </nav>
+
+  <!-- 1st INTERFACE: HOME -->
+  <div id="homeView" class="no-print">
+    <div class="hero-banner">
+      <div class="hero-stage">
+        <div class="hero-badge">DIRECTORATE GENERAL OF TRAINING &middot; MSDE</div>
+        <h1>Kaushal Deekshant Samaroh &amp; Skill India Digital Portal</h1>
+        <p>Craftsmen Training Scheme (CTS) &amp; Craft Instructor Training Scheme (CITS) — Public Dashboard, Notifications &amp; Examination Results</p>
+        <button class="hero-cta" onclick="openResultSearch()">Check CTS / CITS Result &rarr;</button>
+      </div>
+    </div>
+
+    <div class="home-section">
+      <div class="sec-title">ITI Public Dashboard</div>
+      <div class="dash-frame">
+        <div class="dash-topbar">
+          <span>DGT Schemes Dashboard</span>
+          <span class="sub">Dashboard Last Refreshed on 23-12-2026</span>
+        </div>
+        <div class="dash-body">
+          <div class="dash-grid">
+            <div class="kpi-circles">
+              <div class="kpi-ring"><strong>68,91,242</strong><span>Enrolled</span></div>
+              <div class="kpi-ring orange"><strong>55,24,010</strong><span>Trained</span></div>
+              <div class="kpi-ring"><strong>44,23,619</strong><span>Appeared</span></div>
+              <div class="kpi-ring green"><strong>36,92,784</strong><span>Certified</span></div>
+            </div>
+            <div class="bar-card">
+              <div class="bar-card-title">Trained Candidates By Top 5 States</div>
+              <div class="bars-wrap">
+                <div class="bar-col"><div class="bar-fill" style="height:88px"></div><div class="bar-lbl">UP</div></div>
+                <div class="bar-col"><div class="bar-fill" style="height:74px"></div><div class="bar-lbl">MH</div></div>
+                <div class="bar-col"><div class="bar-fill" style="height:64px"></div><div class="bar-lbl">RJ</div></div>
+                <div class="bar-col"><div class="bar-fill" style="height:52px"></div><div class="bar-lbl">BR</div></div>
+                <div class="bar-col"><div class="bar-fill" style="height:44px"></div><div class="bar-lbl">MP</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dash-footer"><span><strong>Microsoft Power BI</strong></span><span>&lt; 1 of 3 &gt;</span></div>
+      </div>
+    </div>
+
+    <div class="home-section">
+      <div class="corners-grid">
+        <div class="corner-card">
+          <div class="corner-head">Student corner</div>
+          <ul class="corner-list">
+            <li>Missing or Improper Trainee Photographs on Hall Tickets for CTS Mains Examinations reg.</li>
+            <li>Activity schedule for All India Trade Test of Craft Instructor under CITS (RPL) regarding.</li>
+            <li>Programme of AITT of Craft Instructors under CITS (RPL) Main &amp; Supplementary Exam.</li>
+            <li>Fourth Revision of schedule of CTS Mains Examination for Session 2022 &amp; 2023 reg.</li>
+          </ul>
+          <div class="corner-btn-wrap"><button class="btn-view-more" onclick="openResultSearch()">View More</button></div>
+        </div>
+
+        <div class="corner-card warm">
+          <div class="corner-head">Institute corner</div>
+          <ul class="corner-list">
+            <li>2025-01-20 De-affiliation order of units lying with zero admission from last six years (2.03 MB).</li>
+            <li>2025-01-16 18th SCAA Meeting De-affiliation surrender order in r.o Odisha State (0.91 MB).</li>
+            <li>2025-01-15 18th SCAA Meeting De-affiliation guidelines.</li>
+          </ul>
+          <div class="corner-btn-wrap"><button class="btn-view-more">View More</button></div>
+        </div>
+
+        <div class="corner-card">
+          <div class="corner-head">Press release</div>
+          <ul class="corner-list">
+            <li>DG Appeal 2024 regarding Skill Development initiatives.</li>
+            <li>Publishing of Advertisement for hiring of Young Professional reg. Dt. 03-09-2024.</li>
+            <li>Introduction of new courses under CTS in ITIs/NSTIs/ITOTs from Session 2024-25 Dt. 07-06-2024.</li>
+            <li>Circular For DDGM to All States dated 09-08-2024.</li>
+          </ul>
+          <div class="corner-btn-wrap"><button class="btn-view-more">View More</button></div>
+        </div>
+
+        <div class="corner-card warm">
+          <div class="corner-head">Minister's</div>
+          <div class="minister-box">
+            <div class="minister-avatar">JC</div>
+            <div class="minister-name">Shri Jayant Chaudhary</div>
+            <div class="minister-role">Hon'ble Minister of State (Independent Charge)<br />Ministry of Skill Development &amp; Entrepreneurship</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="app-band">
+      <div class="app-inner">
+        <div class="app-text">
+          <h3>Download the Skill India Digital App!</h3>
+          <p>Use your mobile phone to meet your skilling needs</p>
+          <div class="store-badges">
+            <span class="store-pill">GET IT ON Google Play</span>
+            <span class="store-pill">Download on the App Store</span>
+          </div>
+        </div>
+        <div class="app-qr-side"><img id="appQr" src="" alt="App QR" /></div>
+      </div>
+    </div>
+
+    <div class="home-section">
+      <div class="sec-title">Building a Skilled India</div>
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">&#128101;</div>
+          <h4>Citizen Centric</h4>
+          <p>Designed to meet the skilling needs of India's diverse and aspiring population.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">&#128200;</div>
+          <h4>Career Focussed</h4>
+          <p>Relevant skill courses, certification, skill centres, jobs, and apprenticeships for professional development.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="partner-strip">
+      <span>Ministry of Skill Development &amp; Entrepreneurship</span>
+      <span>PUBLIC GRIEVANCES</span>
+      <span class="gov">india.gov.in</span>
+      <span>MyGov</span>
+      <span>ISO 27001:2022 Certified</span>
+    </div>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>Platform is Owned by<br /><strong>Ministry of Skill Development &amp; Entrepreneurship, Government of India</strong></div>
+        <div style="text-align:right">Last Modified: Wednesday, 23 Dec 2026<br />&copy; Copyright 2026 - All Rights Reserved</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 2nd INTERFACE: RESULT SEARCH -->
+  <div id="resultSearchView" class="container hidden no-print">
+    <div class="card">
+      <div class="card-header"><h2>Result</h2></div>
+      <div class="card-body">
+        <div class="form-group">
+          <label class="form-label"><span class="req">*</span>Please Select</label>
+          <div class="radio-row">
+            <label class="radio-item"><input type="radio" name="scheme" value="CTS" checked /> CTS</label>
+            <label class="radio-item"><input type="radio" name="scheme" value="CITS" /> CITS</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="prnInput"><span class="req">*</span>PRN No</label>
+          <input type="text" id="prnInput" class="input-box" placeholder="Enter PRN No" onkeydown="if(event.key==='Enter') handleSearch()" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="dobInput"><span class="req">*</span>DOB</label>
+          <input type="date" id="dobInput" class="input-box" onkeydown="if(event.key==='Enter') handleSearch()" />
+        </div>
+        <div class="btn-row">
+          <button class="btn-submit" onclick="handleSearch()">SUBMIT</button>
+          <button class="btn-cancel" onclick="resetForm()">CANCEL</button>
+        </div>
+        <div id="errMsg" class="error-msg"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3rd INTERFACE: VIEW MARKSHEET LISTING -->
+  <div id="listingView" class="container hidden no-print" style="max-width:820px">
+    <div class="card">
+      <div class="card-header">
+        <h2>View Marksheet Listing</h2>
+        <button class="btn-back-orange" onclick="openResultSearch()">&larr; BACK</button>
+      </div>
+      <div class="card-body">
+        <div class="table-scroll">
+          <table class="listing-table">
+            <thead>
+              <tr>
+                <th>Exam Type</th><th>Admission Year</th><th>Academic Year</th>
+                <th>PRN Number</th><th>Trainee Name</th><th>Institute Code</th><th>Institute Name</th>
+              </tr>
+            </thead>
+            <tbody id="listingBody"></tbody>
+          </table>
+        </div>
+        <div class="listing-note">Marksheet dekhne ya PDF save karne ke liye kisi bhi row par tap karein.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4th INTERFACE: MARKSHEET SHEET -->
+  <div id="marksheetView" class="result-wrap hidden">
+    <div class="controls no-print">
+      <button class="btn-back-orange" onclick="openListing()">&larr; Back to Listing</button>
+      <div class="status-badge">Result: Pass</div>
+      <button class="btn-submit" style="padding:8px 18px" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    <div class="scroll-hint no-print">Tip: Print / Save PDF me Paper Size <strong>ISO A4</strong> aur Orientation <strong>Landscape</strong> rakhein.</div>
+
+    <div class="sheet-scroll">
+      <div class="marksheet">
+        <div class="ms-top-ids">
+          <div><strong>Reg No.</strong> <span id="rReg"></span></div>
+          <div><strong>Roll No.:</strong> <span id="rRoll"></span></div>
+        </div>
+        <div class="ms-header-grid">
+          <div class="photo-box"><img id="rPhoto" src="" alt="Candidate Photo" /></div>
+          <div class="center-title">
+            <img src="emblem.png" alt="Emblem" onerror="this.style.display='none'" />
+            <div class="satyamev">सत्यमेव जयते</div>
+            <div class="main-heading">CONSOLIDATED STATEMENT OF MARKS FOR AITT CONDUCTED UNDER THE AEGIS OF NCVT</div>
+            <div class="sub-heading" id="rSession"></div>
+            <div class="sub-heading" id="rSystem"></div>
+          </div>
+          <div class="qr-box"><img id="rQr" src="" alt="Verification QR" /></div>
+        </div>
+
+        <div class="info-section">
+          <div class="info-row">
+            <div class="field field-left"><span class="f-label">Name</span><span class="f-val" id="rName"></span></div>
+            <div class="field field-right"><span class="f-label-auto">Date of Birth</span><span class="f-val" id="rDob"></span></div>
+          </div>
+          <div class="info-row">
+            <div class="field field-left"><span class="f-label">Father's Name</span><span class="f-val" id="rFather"></span></div>
+            <div class="field field-right"><span class="f-label-auto">Exam Month-Year</span><span class="f-val" id="rExam"></span></div>
+          </div>
+          <div class="info-row">
+            <div class="field field-left"><span class="f-label">Trade Name</span><span class="f-val" id="rTrade"></span></div>
+            <div class="field field-mid"><span class="f-label-auto">NSQF Level</span><span class="f-val f-val-center" id="rNsqf"></span></div>
+            <div class="field field-right"><span class="f-label-auto">Trainee Type</span><span class="f-val" id="rType"></span></div>
+          </div>
+          <div class="info-row">
+            <div class="field" style="width:48%"><span class="f-label">Training Duration</span><span class="f-val" id="rDuration"></span></div>
+          </div>
+          <div class="iti-row">
+            <div class="iti-left"><span class="f-label">ITI Name &amp; Address</span><span class="f-val" id="rInstitute"></span></div>
+            <div class="iti-right">
+              <div class="field"><span class="f-label-auto">District</span><span class="f-val" id="rDistrict"></span></div>
+              <div class="field"><span class="f-label-auto">State</span><span class="f-val" id="rState"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <table class="marks-table">
+          <thead>
+            <tr>
+              <th rowspan="2" style="width:38px">S. No.</th><th rowspan="2" style="width:62px">Year</th>
+              <th colspan="2">Trade Theory</th><th colspan="2">Employability Skills</th>
+              <th colspan="2">Workshop Calculation and Science</th><th colspan="2">Engineering Drawing</th>
+              <th colspan="2">Trade Practical</th><th colspan="2">Formative Assessment</th><th colspan="2">Total</th>
+            </tr>
+            <tr>
+              <th>Max Marks</th><th>Marks Secured</th><th>Max Marks</th><th>Marks Secured</th>
+              <th>Max Marks</th><th>Marks Secured</th><th>Max Marks</th><th>Marks Secured</th>
+              <th>Max Marks</th><th>Marks Secured</th><th>Max Marks</th><th>Marks Secured</th>
+              <th>Max Marks</th><th>Marks Secured</th>
+            </tr>
+          </thead>
+          <tbody id="rMarksBody"></tbody>
+        </table>
+
+        <div class="footnote">*Minimum pass marks in Theory Subjects - 40% (Trade Theory, Employability Skills, Workshop Calculation &amp; Science, and Engineering Drawing) and in Practical &amp; Formative Assessment - 60%.</div>
+        <div class="result-line"><strong>RESULT:</strong> <span id="rResultText"></span></div>
+
+        <div class="sign-row">
+          <div class="date-block"><div><strong>Printing Date</strong></div><div class="date-line" id="rPrintDate"></div></div>
+          <div class="date-block"><div><strong>New Delhi</strong></div><div><strong>Date:</strong> <span class="date-line" id="rIssueDate"></span></div></div>
+          <div class="sign-block">
+            <svg class="sign-svg" viewBox="0 0 180 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 40 C26 12, 46 8, 42 26 C38 42, 22 36, 36 30 C52 24, 62 14, 70 28 C76 38, 86 14, 96 24 C104 32, 114 20, 126 26 C138 32, 150 22, 162 24" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+              <path d="M24 44 C68 38, 118 36, 158 39" stroke="#1e3a8a" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            <div class="sign-title">Member Secretary NCVT</div>
+          </div>
+        </div>
+
+        <p class="disclaimer">This is a computer generated Mark Sheet and it does not require any physical signature or attestation. All contents of this Mark Sheet can be verified for authenticity by scanning the QR code printed above. Verification can also be done by visiting the NCVT MIS portal (https://ncvtmis.gov.in) and entering the Roll Number.</p>
+        <p class="disclaimer">The NCVT shall not be responsible for any direct or indirect financial loss, any loss of prestige or reputation, or any other loss or damage caused by any incorrect or fraudulent information in this computer generated certificate that cannot be validated on the NCVT MIS portal. NCVT also reserves the right to take appropriate legal action in such cases.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const student = {
+      scheme: "CTS", prnNo: "R2208080941625", rollNo: "002208080941625",
+      dobIso: "2001-08-06", dobText: "06 Aug 2001", name: "DIPENDRA KUMAR DHANKA",
+      father: "MAHENDRA DHANKA", exam: "Jul 2024", admissionYear: "2022",
+      trade: "Electrician", nsqf: "4", traineeType: "REGULAR", duration: "2 Years",
+      instCode: "PR08001143", instShort: "NISHKAM PRIVATE INDUSTRIAL TRAINING INSTITUTE",
+      institute: "PR08001143 - NISHKAM PRIVATE INDUSTRIAL TRAINING INSTITUTE, NAGAUR, RAJASTHAN",
+      district: "Nagaur", state: "Rajasthan", session: "Academic Session - 2022",
+      system: "All Years (CTS Annual System) Engineering Trades", status: "Pass",
+      printDate: "14 August 2024", issueDate: "14 August 2024", photo: "photo.png",
+      years: [
+        { sno: 1, label: "Year-1", ttMax: 100, ttSec: 50, esMax: 50, esSec: 28, wcsMax: 50, wcsSec: 24, edMax: 50, edSec: 36, tpMax: 250, tpSec: 215, faMax: 200, faSec: 168 },
+        { sno: 2, label: "Year-2", ttMax: 100, ttSec: 48, esMax: 50, esSec: 32, wcsMax: 50, wcsSec: 22, edMax: 50, edSec: 30, tpMax: 250, tpSec: 215, faMax: 200, faSec: 176 }
+      ]
+    };
+
+    const views = ["homeView", "resultSearchView", "listingView", "marksheetView"];
+    function switchView(id) {
+      views.forEach((v) => document.getElementById(v).classList.toggle("hidden", v !== id));
+      window.scrollTo(0, 0);
+    }
+    function openHome() { switchView("homeView"); }
+    function openResultSearch() { document.getElementById("errMsg").textContent = ""; switchView("resultSearchView"); }
+    function openListing() { switchView("listingView"); }
+    function resetForm() { document.getElementById("prnInput").value = ""; document.getElementById("dobInput").value = ""; document.getElementById("errMsg").textContent = ""; }
+
+    function handleSearch() {
+      const scheme = document.querySelector('input[name="scheme"]:checked').value;
+      const prn = document.getElementById("prnInput").value.trim().toUpperCase();
+      const dob = document.getElementById("dobInput").value;
+      const err = document.getElementById("errMsg");
+      if (!prn || !dob) { err.textContent = "Please enter PRN No and DOB."; return; }
+      if (scheme !== student.scheme || (prn !== student.prnNo && prn !== student.rollNo) || dob !== student.dobIso) {
+        err.textContent = "No record found. Check Scheme, PRN No and DOB."; return;
+      }
+      err.textContent = "";
+      document.getElementById("listingBody").innerHTML = [1, 2].map((yr) => `
+        <tr onclick="openMarksheet()">
+          <td>Mains</td><td>${student.admissionYear}</td><td>${yr}</td>
+          <td>${student.prnNo}</td><td>${student.name}</td><td>${student.instCode}</td><td>${student.instShort}</td>
+        </tr>`).join("");
+      openListing();
+    }
+
+    function openMarksheet() {
+      const map = { rReg: student.prnNo, rRoll: student.rollNo, rSession: student.session, rSystem: student.system, rName: student.name, rDob: student.dobText, rFather: student.father, rExam: student.exam, rTrade: student.trade, rNsqf: student.nsqf, rType: student.traineeType, rDuration: student.duration, rInstitute: student.institute, rDistrict: student.district, rState: student.state, rResultText: student.status, rPrintDate: student.printDate, rIssueDate: student.issueDate };
+      Object.keys(map).forEach((k) => (document.getElementById(k).textContent = map[k]));
+      document.getElementById("rPhoto").src = student.photo;
+      document.getElementById("rQr").src = "https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=" + encodeURIComponent(window.location.origin + "/");
+
+      const t = { ttMax:0, ttSec:0, esMax:0, esSec:0, wcsMax:0, wcsSec:0, edMax:0, edSec:0, tpMax:0, tpSec:0, faMax:0, faSec:0, allMax:0, allSec:0 };
+      let html = "";
+      student.years.forEach((y) => {
+        const rMax = y.ttMax+y.esMax+y.wcsMax+y.edMax+y.tpMax+y.faMax;
+        const rSec = y.ttSec+y.esSec+y.wcsSec+y.edSec+y.tpSec+y.faSec;
+        Object.keys(t).forEach((k) => { if (y[k] !== undefined) t[k] += y[k]; });
+        t.allMax += rMax; t.allSec += rSec;
+        html += `<tr><td>${y.sno}</td><td><strong>${y.label}</strong></td><td>${y.ttMax}</td><td>${y.ttSec}</td><td>${y.esMax}</td><td>${y.esSec}</td><td>${y.wcsMax}</td><td>${y.wcsSec}</td><td>${y.edMax}</td><td>${y.edSec}</td><td>${y.tpMax}</td><td>${y.tpSec}</td><td>${y.faMax}</td><td>${y.faSec}</td><td>${rMax}</td><td>${rSec}</td></tr>`;
+      });
+      html += `<tr class="total-row"><td></td><td>Total</td><td>${t.ttMax}</td><td>${t.ttSec}</td><td>${t.esMax}</td><td>${t.esSec}</td><td>${t.wcsMax}</td><td>${t.wcsSec}</td><td>${t.edMax}</td><td>${t.edSec}</td><td>${t.tpMax}</td><td>${t.tpSec}</td><td>${t.faMax}</td><td>${t.faSec}</td><td>${t.allMax}</td><td>${t.allSec}</td></tr>`;
+      document.getElementById("rMarksBody").innerHTML = html;
+      switchView("marksheetView");
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("appQr").src = "https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=" + encodeURIComponent(window.location.origin + "/");
+    });
+  </script>
+</body>
+</html>
